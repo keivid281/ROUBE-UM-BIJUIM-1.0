@@ -1,0 +1,16 @@
+ROUBE UM BIJUIM - MULTIPLAYER
+
+ATUALIZAR
+1. Extraia este zip.
+2. No GitHub, abra o repositório > Add file > Upload files.
+3. Envie server.js, package.json e index.html para a mesma pasta onde está o server.js antigo. Commit changes.
+4. No Render: Build Command "npm install", Start Command "npm start". Se não publicar sozinho: Manual Deploy > Deploy latest commit.
+5. Abra https://roube-um-bijuim.onrender.com/health  -> tem que aparecer "version":2
+6. Jogue em https://roube-um-bijuim.onrender.com (todos pelo mesmo link).
+
+COMO FUNCIONA
+- Quem cria a sala simula o jogo. Se sair ou minimizar, outro jogador assume.
+- Até 4 jogadores; bases sem jogador ficam com bots.
+- Quem cair tem 90 segundos para voltar e manter a base.
+- A sala começa do zero (R$ 100). O progresso solo fica guardado.
+- Bom para jogar entre amigos; não há proteção contra trapaça.
